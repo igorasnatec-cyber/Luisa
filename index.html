@@ -265,7 +265,8 @@ var CONFIG = {
   spotsTaken: null,          // quantas vagas do mês já estão ocupadas (null = não mostra o número)
   showCase: true,            // antes e depois (confirmar autorização do cliente)
   caseLabel: 'Perfil de um cliente nutricionista antes e depois da narrativa visual. Nada de promessa de número: o que muda é como a marca é percebida.',
-  waText: 'Olá, Luísa! Vi a sua página e quero a minha leitura de narrativa visual.\n\nMeu Instagram: @'
+  waText: 'Olá, Luísa! Vi a sua página e quero a minha leitura de narrativa visual.',
+  waEnd: '\n\nMeu Instagram: @'          // fica no fim para a pessoa digitar o @ direto
 };
 
 /* Pixel da Meta */
@@ -296,7 +297,7 @@ document.getElementById('caseLabel').textContent = CONFIG.caseLabel;
 
 /* WhatsApp: sem formulário. Lead + Contact no primeiro clique */
 var sent = false;
-var url = 'https://wa.me/' + CONFIG.waNumber + '?text=' + encodeURIComponent(CONFIG.waText + (ref ? '\n\n(ref: ' + ref + ')' : ''));
+var url = 'https://wa.me/' + CONFIG.waNumber + '?text=' + encodeURIComponent(CONFIG.waText + (ref ? '\n(ref: ' + ref + ')' : '') + CONFIG.waEnd);
 document.querySelectorAll('a.wa').forEach(function(a){
   a.href = url;
   a.addEventListener('click', function(e){
