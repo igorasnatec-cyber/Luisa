@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Curadoria de Poses de Viagem · R$ 50 · Luísa Reis</title>
+<meta name="description" content="Pare de voltar da viagem com as mesmas poses. Curadoria personalizada de pose, ângulo e enquadramento para o seu estilo e o seu destino, por R$ 50.">
+<meta name="theme-color" content="#0B0B0B">
+<meta property="og:title" content="Pare de tirar foto igual à tia zona do grupo">
+<meta property="og:description" content="Curadoria personalizada de pose, ângulo e enquadramento para a sua viagem. R$ 50.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF1EF; --paper:#F7F9F8; --ink:#0E0E0E; --muted:#5F6461; --soft:#8A908C;
+  --line:#D3D9D5; --dark:#0B0B0B; --warm:#9C7B5B; --warm-soft:#E8DED3; --wa:#1FA855;
+  --serif:'Cormorant Garamond','Times New Roman',serif;
+  --sans:'Montserrat','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:520px;margin:0 auto;background:var(--bg);padding-bottom:84px}
+.kicker{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-weight:500;margin:0 0 10px}
+.dark .kicker{color:#A9AEAB}
+h1,h2,h3{font-weight:400;margin:0}
+.h1{font-family:var(--serif);font-style:italic;font-size:41px;line-height:1.03}
+.h2{font-family:var(--serif);font-style:italic;font-size:31px;line-height:1.12;margin-bottom:14px}
+.lead{font-size:15.5px;color:var(--muted);font-weight:300;margin:0}
+.dark .lead{color:#C9CDCA}
+b,strong{font-weight:600}
+.u{background:linear-gradient(transparent 62%,var(--warm-soft) 62%);padding:0 2px}
+.dark .u{background:linear-gradient(transparent 62%,rgba(156,123,91,.55) 62%)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-radius:2px;padding:19px 18px;font-family:var(--sans);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.985)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-light{background:#EEF1EF;color:var(--ink)}
+.btn-dark{background:var(--ink);color:#fff}
+.micro{font-size:11.5px;color:var(--soft);text-align:center;margin:10px 0 0;letter-spacing:.03em}
+.dark .micro{color:#8E938F}
+section{padding:36px 24px;border-bottom:1px solid var(--line)}
+.dark{background:var(--dark);color:#EEF1EF;border-bottom:0}
+
+/* hero */
+.hero{padding:0 0 32px;background:var(--dark);color:#F1F3F2}
+.hero .photo{position:relative;height:400px;overflow:hidden}
+.hero .photo img.p{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hero .photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,11,.35) 0%,rgba(11,11,11,0) 30%,rgba(11,11,11,.25) 55%,rgba(11,11,11,.94) 88%,#0B0B0B 100%)}
+.hero .logo{position:absolute;z-index:2;left:24px;top:22px;height:46px;width:auto;filter:invert(1)}
+.hero .tag{position:absolute;z-index:2;right:20px;top:26px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;border:1px solid rgba(255,255,255,.45);color:#fff;padding:6px 10px}
+.hero .body{padding:0 24px;margin-top:-132px;position:relative;z-index:2}
+.hero .h1{color:#fff;margin:6px 0 14px}
+.pricebox{display:flex;align-items:baseline;gap:12px;margin:18px 0 18px}
+.pricebox .v{font-family:var(--serif);font-size:46px;line-height:1;color:#fff}
+.pricebox .v small{font-size:22px;margin-right:2px}
+.pricebox .d{font-size:12px;color:#A9AEAB;letter-spacing:.04em;line-height:1.35}
+
+/* dores */
+.pains{list-style:none;padding:0;margin:16px 0 22px}
+.pains li{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.pains li:last-child{border-bottom:1px solid var(--line)}
+.pains i{font-style:normal;font-family:var(--serif);font-size:26px;line-height:1;color:var(--warm);min-width:22px}
+.pains b{display:block;font-size:14.5px;margin-bottom:2px}
+.pains span{font-size:13.5px;color:var(--muted);font-weight:300}
+
+/* mecanismo */
+.mech{display:grid;grid-template-columns:1fr;gap:10px;margin:18px 0 6px}
+.mech div{background:#151515;border:1px solid #262626;padding:16px 16px 14px}
+.mech b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:24px;color:#fff;margin-bottom:4px}
+.mech span{font-size:13.5px;color:#B9BEBB;font-weight:300}
+.plus{font-size:13px;color:#C9CDCA;margin:16px 0 0;font-weight:300}
+.plus b{color:#fff}
+
+/* contraste */
+.vs{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:13.5px}
+.vs th{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:500;text-align:left;padding:0 8px 10px 0}
+.vs td{padding:12px 8px 12px 0;border-top:1px solid var(--line);vertical-align:top;font-weight:300;color:var(--muted)}
+.vs td+td{color:var(--ink);font-weight:500}
+
+/* oferta */
+.offer{background:var(--paper);border:1px solid var(--line);padding:22px 20px;margin:6px 0 18px}
+.offer ul{list-style:none;padding:0;margin:0 0 16px}
+.offer li{padding:9px 0 9px 26px;position:relative;font-size:14px;border-bottom:1px dashed var(--line)}
+.offer li:last-child{border-bottom:0}
+.offer li:before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:1.5px solid var(--warm);border-bottom:1.5px solid var(--warm);transform:rotate(-45deg)}
+.offer .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--ink);padding-top:14px}
+.offer .tot>span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.offer .tot b{font-family:var(--serif);font-weight:500;font-size:40px;line-height:1}
+.offer .anc{font-size:12.5px;color:var(--muted);margin:10px 0 0;font-weight:300}
+.scarce{font-size:13px;color:var(--ink);background:var(--warm-soft);padding:12px 14px;margin:0 0 18px;border-left:2px solid var(--warm)}
+
+/* passos */
+.steps{list-style:none;padding:0;margin:16px 0 22px}
+.steps li{display:flex;gap:14px;padding:13px 0;border-top:1px solid #262626}
+.steps i{font-style:normal;flex:none;width:28px;height:28px;border:1px solid #555;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff}
+.steps b{display:block;font-size:14px;color:#fff;margin-bottom:2px}
+.steps span{font-size:13px;color:#B9BEBB;font-weight:300}
+
+/* quem */
+.about{display:flex;gap:16px;align-items:center;margin:4px 0 14px}
+.about img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none}
+.about p{margin:0;font-size:13.5px;color:var(--muted);font-weight:300}
+.about b{color:var(--ink);display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:24px}
+.facts{list-style:none;padding:0;margin:0}
+.facts li{font-size:13.5px;padding:8px 0;border-top:1px solid var(--line);font-weight:300}
+
+/* faq */
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-size:14.5px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-weight:300;font-size:20px;line-height:1;color:var(--warm)}
+details[open] summary:after{content:"–"}
+details p{margin:10px 0 0;font-size:13.5px;color:var(--muted);font-weight:300}
+
+.final{text-align:center}
+.final .h2{color:#fff}
+.foot{text-align:center;padding:28px 24px 24px;font-size:11.5px;color:var(--soft)}
+.foot img{height:40px;width:auto;margin:0 auto 10px;opacity:.85}
+
+/* barra fixa */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,11,11,.96);transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky .in{max-width:492px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sticky .pr{color:#fff;font-family:var(--serif);font-size:26px;white-space:nowrap}
+.sticky .btn{padding:15px 12px;font-size:11.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 1. Gancho do vídeo + oferta + botão na primeira tela -->
+  <header class="hero dark">
+    <div class="photo">
+      <img class="p" src="luisa.webp" alt="Luísa Reis, estrategista em narrativa visual" width="560" height="700">
+      <img class="logo" src="logo.png" alt="Luísa Reis" width="360" height="245">
+      <span class="tag">Viagens de fim de ano</span>
+    </div>
+    <div class="body">
+      <p class="kicker">Curadoria de poses de viagem</p>
+      <h1 class="h1">Para de tirar foto igual à tia zona do grupo.</h1>
+      <p class="lead">A Luísa monta <span class="u">uma curadoria personalizada de pose, ângulo e enquadramento</span> para o seu estilo e o seu destino. Dessa vez, são as suas fotos que todo mundo vai querer copiar.</p>
+      <div class="pricebox"><div class="v"><small>R$</small><span class="js-price">50</span></div><div class="d">pagamento único<br>feito para a sua viagem</div></div>
+      <a class="btn btn-light wa" data-where="hero" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Quero minha curadoria</a>
+      <p class="micro">Você fala direto com a Luísa no WhatsApp · sem formulário</p>
+    </div>
+  </header>
+
+  <!-- 2. Dores ditas no vídeo -->
+  <section>
+    <p class="kicker">Vai viajar no fim do ano?</p>
+    <h2 class="h2">Bonita no espelho, sem graça nas fotos?</h2>
+    <ul class="pains">
+      <li><i>1</i><div><b>As mesmas poses em todas as fotos</b><span>Você volta da viagem e parece que tirou a mesma foto em todos os lugares.</span></div></li>
+      <li><i>2</i><div><b>Um monte de foto salva no Instagram</b><span>Você guarda dezenas de referências e, na hora, não consegue reproduzir nenhuma.</span></div></li>
+      <li><i>3</i><div><b>Look perfeito, lugar incrível… e só uma selfie com os fogos</b><span>O momento passa e a foto que você imaginou não existe.</span></div></li>
+    </ul>
+    <a class="btn btn-dark wa" data-where="dores" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Chega disso, quero a minha</a>
+  </section>
+
+  <!-- 3. Mecanismo com nome -->
+  <section class="dark">
+    <p class="kicker">Como a curadoria resolve</p>
+    <h2 class="h2" style="color:#fff">O Mapa de Poses da sua viagem</h2>
+    <p class="lead">Não é uma pasta de fotos dos outros. É uma seleção feita para você, a partir de três escolhas que mudam a foto:</p>
+    <div class="mech">
+      <div><b>Pose</b><span>O que fazer com o corpo, as mãos e o olhar para a foto não parecer forçada.</span></div>
+      <div><b>Ângulo</b><span>De onde a foto deve ser tirada para valorizar você e o lugar.</span></div>
+      <div><b>Enquadramento</b><span>O que entra na foto e onde você fica, para a cena contar a história da viagem.</span></div>
+    </div>
+    <p class="plus">Tudo escolhido <b>de acordo com o seu estilo e o seu destino de viagem</b>: praia, cidade, festa de réveillon ou o que estiver no seu roteiro.</p>
+  </section>
+
+  <!-- 4. Contraste -->
+  <section>
+    <p class="kicker">Antes × depois da curadoria</p>
+    <h2 class="h2">Em vez de salvar as fotos dos outros…</h2>
+    <table class="vs">
+      <tr><th>Sem curadoria</th><th>Com a curadoria</th></tr>
+      <tr><td>Salva foto de outras pessoas</td><td>Tem poses pensadas para você</td></tr>
+      <tr><td>Improvisa na hora</td><td>Chega no lugar sabendo o que fazer</td></tr>
+      <tr><td>Mesma pose em todo lugar</td><td>Poses diferentes para cada cenário</td></tr>
+      <tr><td>Selfie com os fogos</td><td>A foto que você imaginou</td></tr>
+    </table>
+  </section>
+
+  <!-- 5. Oferta montada -->
+  <section id="oferta">
+    <p class="kicker">A oferta</p>
+    <h2 class="h2">Curadoria de Poses de Viagem</h2>
+    <div class="offer">
+      <ul id="itens"></ul>
+      <div class="tot"><span>Investimento</span><b>R$ <span class="js-price">50</span></b></div>
+      <p class="anc" id="anchor"></p>
+    </div>
+    <div class="scarce" id="scarce"></div>
+    <a class="btn btn-dark wa" data-where="oferta" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Garantir antes de embarcar</a>
+    <p class="micro">A mensagem já vai pronta: é só mandar o seu destino</p>
+  </section>
+
+  <!-- 6. Como funciona -->
+  <section class="dark">
+    <p class="kicker">Como funciona</p>
+    <h2 class="h2" style="color:#fff">Três passos até a foto que todo mundo vai querer copiar</h2>
+    <ul class="steps">
+      <li><i>1</i><div><b>Toque no botão</b><span>Abre o WhatsApp da Luísa com a palavra VIAGEM. Conte o destino, a data e o seu @.</span></div></li>
+      <li><i>2</i><div><b>Ela monta a sua curadoria</b><span>Pose, ângulo e enquadramento escolhidos para o seu estilo e o seu destino.</span></div></li>
+      <li><i>3</i><div><b>Você embarca pronta</b><span id="entregaStep"></span></div></li>
+    </ul>
+    <a class="btn btn-light wa" data-where="passos" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Quero minha curadoria</a>
+  </section>
+
+  <!-- 7. Quem faz -->
+  <section>
+    <p class="kicker">Quem monta a sua curadoria</p>
+    <div class="about">
+      <img src="luisa-mini.webp" alt="Luísa Reis" width="240" height="240">
+      <p><b>Luísa Reis</b>Estrategista em narrativa visual</p>
+    </div>
+    <ul class="facts">
+      <li>6 anos em redação, produção, social media e fotografia.</li>
+      <li>Formada em Jornalismo: olhar editorial para imagem.</li>
+      <li>Dirige a imagem de marcas pessoais no dia a dia, agora aplicada às suas fotos de viagem.</li>
+    </ul>
+  </section>
+
+  <!-- 8. Dúvidas -->
+  <section>
+    <p class="kicker">Dúvidas comuns</p>
+    <details><summary>Preciso de fotógrafo?</summary><p>Não. A curadoria é pensada para você tirar as fotos com quem estiver viajando com você, ou sozinha, com o celular.</p></details>
+    <details><summary>Serve para qualquer destino?</summary><p>Sim. Ela é montada a partir do destino que você contar: praia, cidade, interior, viagem internacional ou festa de réveillon.</p></details>
+    <details><summary>Como recebo?</summary><p id="faqEntrega"></p></details>
+    <details><summary>E se eu viajar em poucos dias?</summary><p id="faqPrazo"></p></details>
+    <details><summary>Como pago?</summary><p id="faqPag"></p></details>
+  </section>
+
+  <!-- 9. Fechamento -->
+  <section class="dark final">
+    <p class="kicker">Antes de embarcar</p>
+    <h2 class="h2">Dessa vez, as fotos que todo mundo vai querer copiar são as suas.</h2>
+    <p class="lead" style="margin-bottom:22px">Curadoria personalizada de pose, ângulo e enquadramento por <b style="color:#fff">R$ <span class="js-price">50</span></b>.</p>
+    <a class="btn btn-light wa" data-where="final" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Mandar VIAGEM para a Luísa</a>
+  </section>
+
+  <div class="foot">
+    <img src="logo.png" alt="Luísa Reis" width="360" height="245">
+    <p>Luísa Reis · Estrategista em Narrativa Visual</p>
+    <p><a id="igFoot" href="https://www.instagram.com/luisaareiss/" target="_blank" rel="noopener">@luisaareiss</a></p>
+  </div>
+
+  <div class="sticky" id="sticky"><div class="in"><span class="pr">R$ <span class="js-price">50</span></span><a class="btn btn-light wa" data-where="barra" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Quero a minha</a></div></div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1c-.2.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol></svg>
+
+<script>
+/* ===== CONFIGURAÇÃO (edite aqui) ===== */
+var CONFIG = {
+  waNumber: '5522997315303',
+  pixelId: '1660514022223555',
+  price: 50,                                  // valor em reais
+  // CONFIRMAR COM A LUÍSA: formato e prazo de entrega
+  entrega: 'Você recebe a sua curadoria pelo WhatsApp, pronta para salvar no celular e abrir na hora da foto.',
+  prazoDias: null,                            // CONFIRMAR: dias úteis para entregar depois do pagamento (null = não mostra)
+  pagamento: 'Pelo Pix, direto com a Luísa no WhatsApp, depois que ela confirmar o seu destino.',
+  itens: [
+    'Seleção de poses pensada para o seu estilo',
+    'Ângulos certos para cada tipo de cenário do seu destino',
+    'Enquadramentos para a foto contar a história da viagem',
+    'Montada a partir do destino e das datas que você contar'
+  ],
+  anchor: 'Menos do que um jantar na viagem, para fotos que ficam para sempre.',
+  vagasSemana: null,                          // capacidade real por semana (null = não mostra número)
+  waText: 'Oi, Luísa! VIAGEM ✈️\nQuero a minha curadoria de poses por R$ ',
+  waEnd: '\n\nMeu destino: \nData da viagem: \nMeu Instagram: @'
+};
+
+/* Pixel da Meta (mesmo pixel da página principal) */
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', CONFIG.pixelId);
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', { content_name: 'Curadoria de Poses de Viagem', value: CONFIG.price, currency: 'BRL' });
+
+function custom(n, p){ try{ fbq('trackCustom', n, p || {}); }catch(e){} }
+var ref = '';
+try { var q = new URLSearchParams(location.search); ref = q.get('utm_content') || q.get('utm_campaign') || q.get('utm_source') || q.get('ref') || ''; } catch(e){}
+
+/* Preenche a oferta a partir do CONFIG */
+document.querySelectorAll('.js-price').forEach(function(el){ el.textContent = CONFIG.price; });
+document.getElementById('itens').innerHTML = CONFIG.itens.map(function(i){ return '<li>' + i + '</li>'; }).join('');
+document.getElementById('anchor').textContent = CONFIG.anchor || '';
+var prazo = CONFIG.prazoDias ? ' Entrega em até ' + CONFIG.prazoDias + ' dias úteis depois do pagamento.' : '';
+document.getElementById('entregaStep').textContent = CONFIG.entrega + prazo;
+document.getElementById('faqEntrega').textContent = CONFIG.entrega + prazo;
+document.getElementById('faqPrazo').textContent = CONFIG.prazoDias
+  ? 'A curadoria leva até ' + CONFIG.prazoDias + ' dias úteis. Se você embarca antes disso, avise a data na mensagem: a Luísa diz na hora se consegue entregar a tempo.'
+  : 'Avise a data na mensagem: a Luísa diz na hora se consegue entregar antes de você embarcar.';
+document.getElementById('faqPag').textContent = CONFIG.pagamento;
+document.getElementById('scarce').innerHTML = CONFIG.vagasSemana
+  ? 'Cada curadoria é feita à mão: a Luísa aceita <b>' + CONFIG.vagasSemana + ' viagens por semana</b>. Garanta a sua antes de embarcar.'
+  : 'Cada curadoria é feita à mão, uma por uma. <b>Garanta a sua com antecedência</b> para receber antes de embarcar.';
+
+/* Barra fixa + rolagem */
+var marks = {}, sticky = document.getElementById('sticky'), hero = document.querySelector('.hero');
+window.addEventListener('scroll', function(){
+  var h = document.documentElement.scrollHeight - innerHeight, pct = h > 0 ? scrollY / h * 100 : 100;
+  [25,50,75,100].forEach(function(m){ if (pct >= m - 1 && !marks[m]){ marks[m] = 1; custom('LP_Viagem_Scroll_' + m); } });
+  sticky.classList.toggle('show', hero.getBoundingClientRect().bottom < 0);
+}, { passive: true });
+
+/* WhatsApp: InitiateCheckout + Lead + Contact no primeiro clique */
+var sent = false;
+var url = 'https://wa.me/' + CONFIG.waNumber + '?text=' + encodeURIComponent(CONFIG.waText + CONFIG.price + '.' + (ref ? '\n(ref: ' + ref + ')' : '') + CONFIG.waEnd);
+document.querySelectorAll('a.wa').forEach(function(a){
+  a.href = url;
+  a.addEventListener('click', function(e){
+    var where = a.getAttribute('data-where');
+    custom('LP_Viagem_Clique_WhatsApp', { onde: where, ref: ref });
+    if (!sent){
+      sent = true;
+      try{
+        fbq('track', 'InitiateCheckout', { content_name: 'Curadoria de Poses de Viagem', value: CONFIG.price, currency: 'BRL' });
+        fbq('track', 'Lead', { content_name: 'Curadoria de Poses de Viagem', value: CONFIG.price, currency: 'BRL', onde: where });
+        fbq('track', 'Contact', { channel: 'whatsapp' });
+      }catch(err){}
+    }
+    e.preventDefault();
+    setTimeout(function(){ location.href = url; }, 200);
+  });
+});
+document.getElementById('igFoot').addEventListener('click', function(){ custom('InstagramClick', { where: 'footer_viagem' }); });
+</script>
+</body>
+</html>
