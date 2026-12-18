@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#120B08">
 <meta property="og:title" content="Pare de tirar foto igual à tia zona do grupo">
 <meta property="og:description" content="Curadoria personalizada de pose, ângulo e enquadramento para a sua viagem. R$ 50.">
-<meta property="og:image" content="h0.jpg">
+<meta property="og:image" content="luisa-hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@ section{padding:40px 24px;border-bottom:1px solid var(--line);position:relative}
 .hero .shot{height:560px}
 .hero .logo{position:absolute;z-index:4;left:22px;top:20px;height:42px;width:auto;filter:invert(1);opacity:.92}
 .hero .tag{position:absolute;z-index:4;right:18px;top:26px;font-size:12px;font-weight:600;text-transform:lowercase;color:#fff;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);padding:7px 12px;border-radius:999px}
-.hero .focus{left:56%;top:150px}
+.hero .focus{left:calc(50% - 46px);top:118px}
 .hero .body{padding:0 24px;margin-top:-210px;position:relative;z-index:4}
 .hero .h1{margin:4px 0 14px}
 .pricebox{display:flex;align-items:center;gap:14px;margin:18px 0 18px}
@@ -143,6 +143,11 @@ section{padding:40px 24px;border-bottom:1px solid var(--line);position:relative}
 .facts{list-style:none;padding:0;margin:0}
 .facts li{font-size:14px;padding:10px 0;border-top:1px solid var(--line);color:var(--sand)}
 
+.portrait{position:relative;margin:6px -24px 18px;overflow:hidden}
+.portrait img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 95%}
+.portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,11,8,0) 70%,#120B08 100%)}
+.portrait .zoom{bottom:20px;z-index:3}
+
 /* faq */
 details{border-top:1px solid var(--line);padding:15px 0}
 details:last-of-type{border-bottom:1px solid var(--line)}
@@ -175,7 +180,7 @@ details p{margin:10px 0 0;font-size:14px;color:var(--mute)}
   <!-- 1. Gancho do vídeo + oferta + botão na primeira tela -->
   <header class="hero">
     <div class="shot">
-      <img src="h0.jpg" alt="Mulher caminhando na praia no pôr do sol" width="720" height="1280" fetchpriority="high">
+      <img src="luisa-hero.jpg" alt="Luísa Reis no fim de tarde" width="900" height="1599" fetchpriority="high" style="object-position:50% 18%">
       <img class="logo" src="logo.png" alt="Luísa Reis" width="360" height="245">
       <span class="tag">viagens de fim de ano</span>
       <div class="focus" aria-hidden="true"><span class="sun"></span></div>
@@ -272,8 +277,11 @@ details p{margin:10px 0 0;font-size:14px;color:var(--mute)}
   <!-- 7. Quem faz -->
   <section>
     <p class="kicker">quem monta a sua curadoria</p>
+    <div class="portrait">
+      <img src="luisa-retrato.jpg" alt="Luísa Reis" width="900" height="1200" loading="lazy">
+      <div class="zoom" aria-hidden="true"><span>0,5</span><span class="on">1×</span><span>2</span><span>3</span></div>
+    </div>
     <div class="about">
-      <img src="luisa-mini.webp" alt="Luísa Reis" width="240" height="240">
       <p><b>Luísa Reis</b>Estrategista em narrativa visual</p>
     </div>
     <ul class="facts">
